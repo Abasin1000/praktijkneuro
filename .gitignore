@@ -1,0 +1,4 @@
+# Lokale testdatabase (wordt automatisch aangemaakt)
+test_neuropraktijk.sqlite
+.DS_Store
+*.log

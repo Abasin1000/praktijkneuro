@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780" font-family="Arial, sans-serif">
+  <rect width="1100" height="780" fill="#f7f5f0"/>
+  <text x="40" y="48" font-size="26" font-weight="bold" fill="#0a3540">Wireframes — Praktijk Burhani</text>
+  <text x="40" y="74" font-size="14" fill="#5a6b6f">Schetsen van de drie belangrijkste schermen. Aba Burhani</text>
+
+  <!-- ============ SCHERM 1: Homepage ============ -->
+  <g transform="translate(40,110)">
+    <rect width="320" height="600" rx="8" fill="#ffffff" stroke="#d9d3c7" stroke-width="2"/>
+    <text x="12" y="-8" font-size="14" font-weight="bold" fill="#c97b4a">1. HOMEPAGE</text>
+    <!-- navbar -->
+    <rect x="0" y="0" width="320" height="44" rx="8" fill="#ffffff" stroke="#d9d3c7"/>
+    <circle cx="28" cy="22" r="10" fill="#0f4c5c"/>
+    <rect x="46" y="17" width="90" height="10" rx="3" fill="#0a3540"/>
+    <rect x="200" y="15" width="40" height="14" rx="3" fill="#e2eef3"/>
+    <rect x="248" y="15" width="60" height="14" rx="3" fill="#0f4c5c"/>
+    <!-- hero -->
+    <rect x="0" y="44" width="320" height="150" fill="#0f4c5c"/>
+    <rect x="20" y="66" width="120" height="8" rx="3" fill="#c97b4a"/>
+    <rect x="20" y="86" width="220" height="14" rx="3" fill="#ffffff"/>
+    <rect x="20" y="106" width="180" height="14" rx="3" fill="#ffffff"/>
+    <rect x="20" y="134" width="200" height="9" rx="3" fill="#7fa6b0"/>
+    <rect x="20" y="150" width="160" height="9" rx="3" fill="#7fa6b0"/>
+    <rect x="20" y="168" width="90" height="20" rx="5" fill="#c97b4a"/>
+    <!-- spreekuren kaarten -->
+    <text x="20" y="226" font-size="13" font-weight="bold" fill="#0a3540">Spreekuren</text>
+    <rect x="20" y="238" width="130" height="80" rx="6" fill="#f7f5f0" stroke="#d9d3c7"/>
+    <rect x="170" y="238" width="130" height="80" rx="6" fill="#f7f5f0" stroke="#d9d3c7"/>
+    <rect x="20" y="330" width="130" height="80" rx="6" fill="#f7f5f0" stroke="#d9d3c7"/>
+    <rect x="170" y="330" width="130" height="80" rx="6" fill="#f7f5f0" stroke="#d9d3c7"/>
+    <rect x="34" y="252" width="80" height="9" rx="3" fill="#0f4c5c"/>
+    <rect x="34" y="268" width="100" height="7" rx="3" fill="#bcc6c9"/>
+    <rect x="34" y="280" width="90" height="7" rx="3" fill="#bcc6c9"/>
+    <rect x="184" y="252" width="80" height="9" rx="3" fill="#0f4c5c"/>
+    <rect x="184" y="268" width="100" height="7" rx="3" fill="#bcc6c9"/>
+    <!-- footer -->
+    <rect x="0" y="540" width="320" height="60" rx="8" fill="#0a3540"/>
+    <rect x="20" y="560" width="120" height="8" rx="3" fill="#7fa6b0"/>
+    <rect x="20" y="576" width="80" height="7" rx="3" fill="#5a6b6f"/>
+  </g>
+
+  <!-- ============ SCHERM 2: Formulier ============ -->
+  <g transform="translate(390,110)">
+    <rect width="320" height="600" rx="8" fill="#ffffff" stroke="#d9d3c7" stroke-width="2"/>
+    <text x="12" y="-8" font-size="14" font-weight="bold" fill="#c97b4a">2. AFSPRAAK AANVRAGEN</text>
+    <text x="20" y="36" font-size="15" font-weight="bold" fill="#0a3540">Afspraak aanvragen</text>
+    <!-- velden -->
+    <rect x="20" y="54" width="80" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="20" y="66" width="280" height="30" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="20" y="108" width="60" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="20" y="120" width="135" height="30" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="165" y="108" width="60" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="165" y="120" width="135" height="30" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="20" y="162" width="60" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="20" y="174" width="135" height="30" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="165" y="162" width="60" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="165" y="174" width="135" height="30" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="20" y="216" width="60" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="20" y="228" width="135" height="30" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="165" y="216" width="60" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="165" y="228" width="135" height="30" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="20" y="270" width="80" height="8" rx="3" fill="#0f4c5c"/>
+    <rect x="20" y="282" width="280" height="70" rx="5" fill="#ffffff" stroke="#d9d3c7"/>
+    <!-- knop -->
+    <rect x="20" y="368" width="280" height="34" rx="6" fill="#c97b4a"/>
+    <rect x="120" y="380" width="80" height="10" rx="3" fill="#ffffff"/>
+    <!-- succesmelding (gestippeld, toekomstige toestand) -->
+    <rect x="20" y="420" width="280" height="40" rx="6" fill="#e4f1e6" stroke="#3a7d44" stroke-dasharray="4"/>
+    <rect x="34" y="436" width="200" height="8" rx="3" fill="#3a7d44"/>
+    <text x="20" y="494" font-size="11" fill="#5a6b6f">Na verzenden: groene</text>
+    <text x="20" y="510" font-size="11" fill="#5a6b6f">bevestiging via de webservice</text>
+  </g>
+
+  <!-- ============ SCHERM 3: Dashboard ============ -->
+  <g transform="translate(740,110)">
+    <rect width="320" height="600" rx="8" fill="#ffffff" stroke="#d9d3c7" stroke-width="2"/>
+    <text x="12" y="-8" font-size="14" font-weight="bold" fill="#c97b4a">3. DASHBOARD (arts)</text>
+    <!-- header -->
+    <rect x="0" y="0" width="320" height="40" rx="8" fill="#0a3540"/>
+    <circle cx="26" cy="20" r="9" fill="#0f4c5c"/>
+    <rect x="42" y="15" width="80" height="9" rx="3" fill="#ffffff"/>
+    <rect x="240" y="14" width="60" height="12" rx="3" fill="#7fa6b0"/>
+    <!-- titel -->
+    <rect x="20" y="56" width="140" height="12" rx="3" fill="#0a3540"/>
+    <!-- statistieken -->
+    <rect x="20" y="80" width="85" height="56" rx="6" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="118" y="80" width="85" height="56" rx="6" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="215" y="80" width="85" height="56" rx="6" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="34" y="94" width="24" height="18" rx="3" fill="#0f4c5c"/>
+    <rect x="34" y="118" width="50" height="6" rx="3" fill="#bcc6c9"/>
+    <rect x="132" y="94" width="24" height="18" rx="3" fill="#0f4c5c"/>
+    <rect x="229" y="94" width="24" height="18" rx="3" fill="#0f4c5c"/>
+    <!-- filters -->
+    <rect x="20" y="150" width="40" height="20" rx="10" fill="#0f4c5c"/>
+    <rect x="66" y="150" width="44" height="20" rx="10" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="116" y="150" width="56" height="20" rx="10" fill="#ffffff" stroke="#d9d3c7"/>
+    <rect x="178" y="150" width="56" height="20" rx="10" fill="#ffffff" stroke="#d9d3c7"/>
+    <!-- tabel -->
+    <rect x="20" y="184" width="280" height="28" fill="#efe9df"/>
+    <rect x="32" y="194" width="50" height="8" rx="3" fill="#5a6b6f"/>
+    <rect x="120" y="194" width="50" height="8" rx="3" fill="#5a6b6f"/>
+    <rect x="210" y="194" width="40" height="8" rx="3" fill="#5a6b6f"/>
+    <!-- rijen -->
+    <g>
+      <rect x="20" y="212" width="280" height="46" fill="#ffffff" stroke="#eee"/>
+      <rect x="32" y="224" width="70" height="8" rx="3" fill="#0a3540"/>
+      <rect x="32" y="238" width="90" height="6" rx="3" fill="#bcc6c9"/>
+      <rect x="120" y="224" width="60" height="7" rx="3" fill="#5a6b6f"/>
+      <rect x="210" y="222" width="44" height="16" rx="8" fill="#e2eef3"/>
+      <rect x="262" y="222" width="34" height="16" rx="4" fill="#ffffff" stroke="#d9d3c7"/>
+    </g>
+    <g>
+      <rect x="20" y="258" width="280" height="46" fill="#fafaf7" stroke="#eee"/>
+      <rect x="32" y="270" width="70" height="8" rx="3" fill="#0a3540"/>
+      <rect x="32" y="284" width="90" height="6" rx="3" fill="#bcc6c9"/>
+      <rect x="120" y="270" width="60" height="7" rx="3" fill="#5a6b6f"/>
+      <rect x="210" y="268" width="44" height="16" rx="8" fill="#e4f1e6"/>
+      <rect x="262" y="268" width="34" height="16" rx="4" fill="#ffffff" stroke="#d9d3c7"/>
+    </g>
+    <g>
+      <rect x="20" y="304" width="280" height="46" fill="#ffffff" stroke="#eee"/>
+      <rect x="32" y="316" width="70" height="8" rx="3" fill="#0a3540"/>
+      <rect x="32" y="330" width="90" height="6" rx="3" fill="#bcc6c9"/>
+      <rect x="120" y="316" width="60" height="7" rx="3" fill="#5a6b6f"/>
+      <rect x="210" y="314" width="44" height="16" rx="8" fill="#e2eef3"/>
+      <rect x="262" y="314" width="34" height="16" rx="4" fill="#ffffff" stroke="#d9d3c7"/>
+    </g>
+    <text x="20" y="380" font-size="11" fill="#5a6b6f">Statussen: nieuw / bevestigd /</text>
+    <text x="20" y="396" font-size="11" fill="#5a6b6f">geweigerd / afgerond</text>
+  </g>
+
+  <!-- legenda -->
+  <text x="40" y="755" font-size="12" fill="#5a6b6f">Kleuren: petrolblauw (#0f4c5c) = vertrouwen · terracotta (#c97b4a) = actie · ivoor (#f7f5f0) = rustige achtergrond</text>
+</svg>
